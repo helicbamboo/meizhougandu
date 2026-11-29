@@ -1,4 +1,4 @@
-# Nyabot
+# meizhougandu
 
 一个基于 OneBot v11 的 QQ 群聊机器人，支持多轮上下文对话、消息记录、机语翻译、知识检索和图片历史。
 
