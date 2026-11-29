@@ -1,0 +1,18 @@
+# Copy this file to ai_config.yaml and fill in your own values.
+# Never commit the completed ai_config.yaml.
+api_key: <YOUR_API_KEY>
+base_url: <YOUR_API_BASE_URL>
+model: <YOUR_MODEL_NAME>
+
+chat_reasoning_effort: "low"
+relevance_reasoning_effort: "none"
+dialogue_instruction_reasoning_effort: "none"
+translation_reasoning_effort: "low"
+
+chat_request_timeout_seconds: 60
+translation_request_timeout_seconds: 180
+max_retries: 0
+
+history_image_max_count: 8
+history_image_max_file_bytes: 5242880
+history_image_max_total_bytes: 10485760

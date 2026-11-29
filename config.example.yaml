@@ -1,0 +1,13 @@
+# Copy this file to config.yaml and replace each group list with your own.
+managers:
+  manager_send_message_multiple:
+    enabled: true
+    groups: []
+
+  manager_save_message:
+    enabled: true
+    groups: []
+
+  manager_translate:
+    enabled: true
+    groups: []

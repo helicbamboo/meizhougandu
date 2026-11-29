@@ -1,0 +1,5 @@
+openai>=2.0
+pymongo>=4.0
+PyYAML>=6.0
+requests>=2.31
+websockets>=12.0

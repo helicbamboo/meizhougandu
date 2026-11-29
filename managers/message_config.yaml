@@ -1,0 +1,6 @@
+multi_message_interval_seconds: 0.5  # 多条消息发送间隔，单位为秒
+conversation_queue_limit: 5  # 普通对话等待队列上限
+deferred_conversation_queue_limit: 10  # 延迟对话等待队列上限
+relevance_threshold: 5  # 普通消息相关性阈值
+deferred_relevance_threshold: 7  # 延迟消息相关性阈值
+knowledge_importance_threshold: 5  # 触发知识整理的重要性阈值
